@@ -1,0 +1,424 @@
+# Raio-X do projeto: app-advogado-novo-main-1
+
+Feito pela receita Raio-X (sem IA). Leve este arquivo para a IA junto com o pedido.
+
+## Telas do app (rotas)
+- `/` — client/src/App.tsx:97
+- `/assistente` — client/src/App.tsx:98
+- `/auditoria` — client/src/App.tsx:104
+- `/comparador` — client/src/App.tsx:103
+- `/consulta` — client/src/App.tsx:105
+- `/corporativo` — client/src/App.tsx:107
+- `/filtrador` — client/src/App.tsx:110
+- `/painel` — client/src/App.tsx:106
+- `/pdpj` — client/src/App.tsx:108
+- `/playground` — client/src/App.tsx:99
+- `/playground-python` — client/src/App.tsx:100
+- `/playground-react` — client/src/App.tsx:101
+- `/previdenciario` — client/src/App.tsx:111
+- `/token` — client/src/App.tsx:102
+- `/tramitacao` — client/src/App.tsx:109
+
+## O app chama o servidor
+- `/api/auth/check` — client/src/App.tsx:121
+- `/api/corporativo/advogado/cpf/${cpfClean}` — client/src/pages/consulta-corporativo.tsx:116
+- `/api/corporativo/advogado/oab/${oabUf}/${num}` — client/src/pages/consulta-corporativo.tsx:141
+- `/api/corporativo/magistrados/${magTribunal}` — client/src/pages/consulta-corporativo.tsx:166
+- `/api/pdpj/status` — client/src/pages/consulta-pdpj.tsx:78
+- `/api/pdpj/test-connection` — client/src/pages/consulta-pdpj.tsx:114
+- `/api/pdpj/comunicacoes` — client/src/pages/consulta-pdpj.tsx:135
+- `/api/pdpj/representados` — client/src/pages/consulta-pdpj.tsx:160
+- `/api/pdpj/habilitacao` — client/src/pages/consulta-pdpj.tsx:190
+- `/api/pdpj/pessoa` — client/src/pages/consulta-pdpj.tsx:219
+- `/api/tts` — client/src/pages/legal-assistant.tsx:401
+- `/api/doc-templates/upload-docx` — client/src/pages/legal-assistant.tsx:664
+- `/api/export/word-with-template` — client/src/pages/legal-assistant.tsx:692
+- `/api/jurisprudencia/buscar` — client/src/pages/legal-assistant.tsx:950
+- `/api/import/url` — client/src/pages/legal-assistant.tsx:1005
+- `/api/upload/extract-text` — client/src/pages/legal-assistant.tsx:1058
+- `/api/upload/transcribe` — client/src/pages/legal-assistant.tsx:1119
+- `/api/ai/process` — client/src/pages/legal-assistant.tsx:1232
+- `/api/ai/process` — client/src/pages/legal-assistant.tsx:1312
+- `/api/ai/refine` — client/src/pages/legal-assistant.tsx:1409
+- `/api/upload/extract-text` — client/src/pages/legal-assistant.tsx:1553
+- `/api/upload/extract-text` — client/src/pages/legal-assistant.tsx:1596
+- `/api/prompt-templates` — client/src/pages/legal-assistant.tsx:502
+- `/api/prompt-templates/${id}` — client/src/pages/legal-assistant.tsx:514
+- `/api/prompt-templates/${id}` — client/src/pages/legal-assistant.tsx:526
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:582
+- `/api/doc-templates/${id}` — client/src/pages/legal-assistant.tsx:594
+- `/api/doc-templates/${id}` — client/src/pages/legal-assistant.tsx:606
+- `/api/ai-history/${id}` — client/src/pages/legal-assistant.tsx:724
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:734
+- `/api/custom-actions` — client/src/pages/legal-assistant.tsx:782
+- `/api/custom-actions/${id}` — client/src/pages/legal-assistant.tsx:794
+- `/api/custom-actions/${id}` — client/src/pages/legal-assistant.tsx:806
+- `/api/ementas` — client/src/pages/legal-assistant.tsx:816
+- `/api/ementas/${id}` — client/src/pages/legal-assistant.tsx:828
+- `/api/ementas/${id}` — client/src/pages/legal-assistant.tsx:840
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1271
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1360
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1452
+- `/api/custom-actions` — client/src/pages/legal-assistant.tsx:458
+- `/api/ementas` — client/src/pages/legal-assistant.tsx:462
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:466
+- `/api/prompt-templates` — client/src/pages/legal-assistant.tsx:480
+- `/api/prompt-templates` — client/src/pages/legal-assistant.tsx:506
+- `/api/prompt-templates` — client/src/pages/legal-assistant.tsx:518
+- `/api/prompt-templates` — client/src/pages/legal-assistant.tsx:529
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:577
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:586
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:598
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:609
+- `/api/doc-templates` — client/src/pages/legal-assistant.tsx:667
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:727
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:737
+- `/api/custom-actions` — client/src/pages/legal-assistant.tsx:786
+- `/api/custom-actions` — client/src/pages/legal-assistant.tsx:798
+- `/api/custom-actions` — client/src/pages/legal-assistant.tsx:809
+- `/api/ementas` — client/src/pages/legal-assistant.tsx:820
+- `/api/ementas` — client/src/pages/legal-assistant.tsx:832
+- `/api/ementas` — client/src/pages/legal-assistant.tsx:843
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1276
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1365
+- `/api/ai-history` — client/src/pages/legal-assistant.tsx:1457
+- `/api/auth/login` — client/src/pages/login.tsx:24
+- `/api/datajud/consulta-oab` — client/src/pages/painel-processos.tsx:138
+- `/api/datajud/consulta` — client/src/pages/painel-processos.tsx:220
+- `/api/datajud/consulta` — client/src/pages/painel-processos.tsx:267
+- `/api/processos/${id}` — client/src/pages/painel-processos.tsx:112
+- `/api/processos/${id}` — client/src/pages/painel-processos.tsx:120
+- `/api/processos` — client/src/pages/painel-processos.tsx:165
+- `/api/processos` — client/src/pages/painel-processos.tsx:191
+- `/api/processos` — client/src/pages/painel-processos.tsx:238
+- `/api/processos/${processo.id}` — client/src/pages/painel-processos.tsx:280
+- `/api/processos` — client/src/pages/painel-processos.tsx:108
+- `/api/processos` — client/src/pages/painel-processos.tsx:114
+- `/api/processos` — client/src/pages/painel-processos.tsx:122
+- `/api/processos` — client/src/pages/painel-processos.tsx:177
+- `/api/processos` — client/src/pages/painel-processos.tsx:205
+- `/api/processos` — client/src/pages/painel-processos.tsx:251
+- `/api/processos` — client/src/pages/painel-processos.tsx:287
+- `/api/snippets` — client/src/pages/playground-python.tsx:163
+- `/api/snippets/${id}` — client/src/pages/playground-python.tsx:183
+- `/api/snippets/${id}` — client/src/pages/playground-python.tsx:193
+- `/api/snippets` — client/src/pages/playground-python.tsx:158
+- `/api/snippets` — client/src/pages/playground-python.tsx:173
+- `/api/snippets` — client/src/pages/playground-python.tsx:186
+- `/api/snippets` — client/src/pages/playground-python.tsx:197
+- `/api/snippets` — client/src/pages/playground-react.tsx:167
+- `/api/snippets/${id}` — client/src/pages/playground-react.tsx:187
+- `/api/snippets/${id}` — client/src/pages/playground-react.tsx:197
+- `/api/snippets` — client/src/pages/playground-react.tsx:162
+- `/api/snippets` — client/src/pages/playground-react.tsx:177
+- `/api/snippets` — client/src/pages/playground-react.tsx:190
+- `/api/snippets` — client/src/pages/playground-react.tsx:201
+- `/api/code/run` — client/src/pages/playground.tsx:499
+- `/api/snippets` — client/src/pages/playground.tsx:816
+- `/api/snippets/${id}` — client/src/pages/playground.tsx:830
+- `/api/snippets/${id}` — client/src/pages/playground.tsx:840
+- `/api/snippets` — client/src/pages/playground.tsx:804
+- `/api/snippets` — client/src/pages/playground.tsx:820
+- `/api/snippets` — client/src/pages/playground.tsx:833
+- `/api/snippets` — client/src/pages/playground.tsx:844
+- `/api/previdenciario/extrair` — client/src/pages/previdenciario.tsx:186
+- `/api/jwt/status` — client/src/pages/token-generator.tsx:61
+- `/api/jwt/generate` — client/src/pages/token-generator.tsx:92
+- `/api/tramitacao/test` — client/src/pages/tramitacao.tsx:73
+- `/api/tramitacao/clientes` — client/src/pages/tramitacao.tsx:87
+- `/api/tramitacao/clientes/${selectedCliente.id}` — client/src/pages/tramitacao.tsx:101
+- `/api/tramitacao/usuarios` — client/src/pages/tramitacao.tsx:125
+- `/api/settings/tramitacao_token` — client/src/pages/tramitacao.tsx:59
+- `/api/tramitacao/notas` — client/src/pages/tramitacao.tsx:135
+- `/api/tramitacao/notas/${id}` — client/src/pages/tramitacao.tsx:151
+- `/api/tramitacao/sync-publicacoes` — client/src/pages/tramitacao.tsx:164
+- `/api/tramitacao/publicacoes/${id}/lida` — client/src/pages/tramitacao.tsx:179
+- `/api/settings/tramitacao_token` — client/src/pages/tramitacao.tsx:51
+- `/api/settings/tramitacao_token` — client/src/pages/tramitacao.tsx:61
+- `/api/tramitacao/clientes` — client/src/pages/tramitacao.tsx:62
+- `/api/tramitacao/clientes` — client/src/pages/tramitacao.tsx:85
+- `/api/tramitacao/clientes` — client/src/pages/tramitacao.tsx:99
+- `/api/tramitacao/notas` — client/src/pages/tramitacao.tsx:110
+- `/api/tramitacao/usuarios` — client/src/pages/tramitacao.tsx:123
+- `/api/tramitacao/publicacoes` — client/src/pages/tramitacao.tsx:157
+- `/api/tramitacao/publicacoes` — client/src/pages/tramitacao.tsx:166
+- `/api/tramitacao/publicacoes` — client/src/pages/tramitacao.tsx:180
+- `/api/code-snippets` — src/App.js:19
+- `/api/run-code` — src/App.js:31
+- `/api/save-code` — src/App.js:47
+
+## Rotas que o servidor tem
+- POST `/api/run-code` — server.js:26
+- POST `/api/save-code` — server.js:83
+- GET `/api/code-snippets` — server.js:103
+- GET `/api/conversations` — server/routes (2).ts:12
+- GET `/api/conversations/:id` — server/routes (2).ts:23
+- POST `/api/conversations` — server/routes (2).ts:39
+- DELETE `/api/conversations/:id` — server/routes (2).ts:51
+- POST `/api/conversations/:id/messages` — server/routes (2).ts:63
+- GET `/sw.js` — server/routes.ts:209
+- GET `/api/auth/check` — server/routes.ts:216
+- POST `/api/auth/login` — server/routes.ts:227
+- POST `/api/auth/logout` — server/routes.ts:240
+- GET `/parecer/:id` — server/routes.ts:245
+- GET `/api/tjmg/fatores` — server/routes.ts:304
+- POST `/api/pdpj/test-connection` — server/routes.ts:339
+- GET `/api/pdpj/status` — server/routes.ts:416
+- POST `/api/pdpj/comunicacoes` — server/routes.ts:420
+- POST `/api/pdpj/representados` — server/routes.ts:463
+- POST `/api/pdpj/habilitacao` — server/routes.ts:499
+- POST `/api/pdpj/pessoa` — server/routes.ts:528
+- POST `/api/webhooks/tramitacao` — server/routes.ts:559
+- POST `/api/share/parecer` — server/routes.ts:592
+- GET `/api/snippets` — server/routes.ts:606
+- GET `/api/snippets/:id` — server/routes.ts:615
+- POST `/api/snippets` — server/routes.ts:627
+- PATCH `/api/snippets/:id` — server/routes.ts:640
+- DELETE `/api/snippets/:id` — server/routes.ts:662
+- GET `/api/custom-actions` — server/routes.ts:671
+- POST `/api/custom-actions` — server/routes.ts:680
+- PATCH `/api/custom-actions/:id` — server/routes.ts:693
+- DELETE `/api/custom-actions/:id` — server/routes.ts:709
+- GET `/api/ementas` — server/routes.ts:718
+- POST `/api/ementas` — server/routes.ts:727
+- PATCH `/api/ementas/:id` — server/routes.ts:740
+- DELETE `/api/ementas/:id` — server/routes.ts:756
+- POST `/api/jurisprudencia/buscar` — server/routes.ts:765
+- GET `/api/ai-history` — server/routes.ts:913
+- POST `/api/ai-history` — server/routes.ts:922
+- DELETE `/api/ai-history/:id` — server/routes.ts:935
+- DELETE `/api/ai-history` — server/routes.ts:944
+- GET `/api/prompt-templates` — server/routes.ts:953
+- POST `/api/prompt-templates` — server/routes.ts:962
+- PATCH `/api/prompt-templates/:id` — server/routes.ts:973
+- DELETE `/api/prompt-templates/:id` — server/routes.ts:985
+- GET `/api/doc-templates` — server/routes.ts:994
+- POST `/api/doc-templates` — server/routes.ts:1003
+- PATCH `/api/doc-templates/:id` — server/routes.ts:1014
+- DELETE `/api/doc-templates/:id` — server/routes.ts:1026
+- POST `/api/doc-templates/upload-docx` — server/routes.ts:1035
+- POST `/api/export/word-with-template` — server/routes.ts:1067
+- POST `/api/import/url` — server/routes.ts:1408
+- POST `/api/upload/extract-text` — server/routes.ts:1454
+- POST `/api/upload/transcribe` — server/routes.ts:1519
+- POST `/api/ai/process` — server/routes.ts:1610
+- POST `/api/ai/refine` — server/routes.ts:1709
+- GET `/api/robo-juridico/status` — server/routes.ts:1873
+- POST `/api/robo-juridico/executar` — server/routes.ts:1885
+- POST `/api/export/word` — server/routes.ts:1912
+- POST `/api/jwt/generate` — server/routes.ts:2083
+- POST `/api/tts` — server/routes.ts:2192
+- GET `/api/jwt/status` — server/routes.ts:2239
+- GET `/api/processos` — server/routes.ts:2244
+- GET `/api/processos/:id` — server/routes.ts:2253
+- POST `/api/processos` — server/routes.ts:2263
+- PATCH `/api/processos/:id` — server/routes.ts:2288
+- DELETE `/api/processos/:id` — server/routes.ts:2308
+- POST `/api/datajud/consulta` — server/routes.ts:2377
+- POST `/api/datajud/consulta-oab` — server/routes.ts:2458
+- POST `/api/datajud/consulta-cpf` — server/routes.ts:2537
+- GET `/api/corporativo/advogado/cpf/:cpf` — server/routes.ts:2630
+- GET `/api/corporativo/advogado/oab/:uf/:inscricao` — server/routes.ts:2657
+- GET `/api/corporativo/magistrados/:tribunal` — server/routes.ts:2684
+- GET `/api/pdpj/status` — server/routes.ts:2783
+- POST `/api/pdpj/test-connection` — server/routes.ts:2788
+- POST `/api/pdpj/comunicacoes` — server/routes.ts:2820
+- POST `/api/pdpj/representados` — server/routes.ts:2856
+- POST `/api/pdpj/habilitacao` — server/routes.ts:2894
+- POST `/api/pdpj/pessoa` — server/routes.ts:2930
+- GET `/api/datajud/tribunais` — server/routes.ts:2970
+- GET `/api/settings/:key` — server/routes.ts:2979
+- PUT `/api/settings/:key` — server/routes.ts:2988
+- GET `/api/tramitacao/clientes` — server/routes.ts:3015
+- POST `/api/tramitacao/clientes` — server/routes.ts:3030
+- GET `/api/tramitacao/clientes/:id` — server/routes.ts:3042
+- PATCH `/api/tramitacao/clientes/:id` — server/routes.ts:3054
+- GET `/api/tramitacao/notas` — server/routes.ts:3066
+- POST `/api/tramitacao/notas` — server/routes.ts:3082
+- DELETE `/api/tramitacao/notas/:id` — server/routes.ts:3094
+- GET `/api/tramitacao/usuarios` — server/routes.ts:3105
+- GET `/api/tramitacao/test` — server/routes.ts:3117
+- GET `/api/tramitacao/publicacoes` — server/routes.ts:3138
+- POST `/api/tramitacao/sync-publicacoes` — server/routes.ts:3148
+- PATCH `/api/tramitacao/publicacoes/:id/lida` — server/routes.ts:3212
+- POST `/api/code/run` — server/routes.ts:3221
+- POST `/api/previdenciario/extrair` — server/routes.ts:3284
+- GET `/api/conversations` — server/routes.ts:3356
+- POST `/api/conversations` — server/routes.ts:3365
+- GET `/api/conversations/:id` — server/routes.ts:3375
+- POST `/api/conversations/:id/messages` — server/routes.ts:3386
+- DELETE `/api/conversations/:id` — server/routes.ts:3397
+- GET `/api/conversations` — server/replit_integrations/audio/routes.ts:17
+- GET `/api/conversations/:id` — server/replit_integrations/audio/routes.ts:28
+- POST `/api/conversations` — server/replit_integrations/audio/routes.ts:44
+- DELETE `/api/conversations/:id` — server/replit_integrations/audio/routes.ts:56
+- POST `/api/conversations/:id/messages` — server/replit_integrations/audio/routes.ts:68
+- GET `/api/conversations` — server/replit_integrations/chat/routes.ts:19
+- GET `/api/conversations/:id` — server/replit_integrations/chat/routes.ts:30
+- POST `/api/conversations` — server/replit_integrations/chat/routes.ts:46
+- DELETE `/api/conversations/:id` — server/replit_integrations/chat/routes.ts:58
+- POST `/api/conversations/:id/messages` — server/replit_integrations/chat/routes.ts:70
+- POST `/api/generate-image` — server/replit_integrations/image/routes.ts:12
+
+## ❌ Chamadas SEM rota no servidor (vão dar erro)
+- nenhuma ✅
+
+## Rotas do servidor que ninguém chama
+- GET `/api/conversations` — server/routes (2).ts:12
+- GET `/api/conversations/:id` — server/routes (2).ts:23
+- POST `/api/conversations` — server/routes (2).ts:39
+- DELETE `/api/conversations/:id` — server/routes (2).ts:51
+- POST `/api/conversations/:id/messages` — server/routes (2).ts:63
+- POST `/api/auth/logout` — server/routes.ts:240
+- GET `/api/tjmg/fatores` — server/routes.ts:304
+- POST `/api/webhooks/tramitacao` — server/routes.ts:559
+- POST `/api/share/parecer` — server/routes.ts:592
+- GET `/api/robo-juridico/status` — server/routes.ts:1873
+- POST `/api/robo-juridico/executar` — server/routes.ts:1885
+- POST `/api/export/word` — server/routes.ts:1912
+- POST `/api/datajud/consulta-cpf` — server/routes.ts:2537
+- GET `/api/datajud/tribunais` — server/routes.ts:2970
+- GET `/api/conversations` — server/routes.ts:3356
+- POST `/api/conversations` — server/routes.ts:3365
+- GET `/api/conversations/:id` — server/routes.ts:3375
+- POST `/api/conversations/:id/messages` — server/routes.ts:3386
+- DELETE `/api/conversations/:id` — server/routes.ts:3397
+- GET `/api/conversations` — server/replit_integrations/audio/routes.ts:17
+- GET `/api/conversations/:id` — server/replit_integrations/audio/routes.ts:28
+- POST `/api/conversations` — server/replit_integrations/audio/routes.ts:44
+- DELETE `/api/conversations/:id` — server/replit_integrations/audio/routes.ts:56
+- POST `/api/conversations/:id/messages` — server/replit_integrations/audio/routes.ts:68
+- GET `/api/conversations` — server/replit_integrations/chat/routes.ts:19
+- GET `/api/conversations/:id` — server/replit_integrations/chat/routes.ts:30
+- POST `/api/conversations` — server/replit_integrations/chat/routes.ts:46
+- DELETE `/api/conversations/:id` — server/replit_integrations/chat/routes.ts:58
+- POST `/api/conversations/:id/messages` — server/replit_integrations/chat/routes.ts:70
+- POST `/api/generate-image` — server/replit_integrations/image/routes.ts:12
+
+## 🌉 Pontes (o servidor chama outro site/IA)
+- (fora de rota) → http://blog.stevenlevithan.com/archives/parseuri — client/public/tinymce/tinymce.js:19972
+- (fora de rota) → http://www.site.com/dir/ — client/public/tinymce/tinymce.js:20030
+- (fora de rota) → http://www.site.com/dir/somedir/somefile.htm — client/public/tinymce/tinymce.js:20030
+- (fora de rota) → http://www.site.com/dir/somedir/somefile.htm — client/public/tinymce/tinymce.js:20066
+- (fora de rota) → http://www.site.com/dir/ — client/public/tinymce/tinymce.js:20067
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/8/urldialog/#configuration — client/public/tinymce/tinymce.js:24660
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/latest/license-key/ — client/public/tinymce/tinymce.js:24855
+- (fora de rota) → https://bugs.webkit.org/show_bug.cgi?id=49141 — client/public/tinymce/tinymce.js:33670
+- (fora de rota) → http://www.cse.yorku.ca/~oz/hash.html — client/public/tinymce/tinymce.js:37394
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/8/contextform/ — client/public/tinymce/tinymce.js:39429
+- (fora de rota) → http://site/dir/file — client/public/tinymce/tinymce.js:40616
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/8/basic-setup/ — client/public/tinymce/tinymce.js:40736
+- (fora de rota) → https://url.spec.whatwg.org/#url-scheme-string — client/public/tinymce/plugins/autolink/plugin.js:96
+- (fora de rota) → https://en.cppreference.com/w/cpp/language/class — client/public/tinymce/plugins/codesample/plugin.js:1877
+- (fora de rota) → https://drafts.csswg.org/css-values-3/#urls — client/public/tinymce/plugins/codesample/plugin.js:2283
+- (fora de rota) → https://cdnjs.cloudflare.com/ajax/libs/twemoji/15.1.0/72x72/ — client/public/tinymce/plugins/emoticons/plugin.js:478
+- (fora de rota) → https://cdnjs.cloudflare.com/ajax/libs/twemoji/15.1.0/72x72/ — client/public/tinymce/plugins/emoticons/plugin.min.js:1
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/${tinymce.majorVersion}/${x.slug}/ — client/public/tinymce/plugins/help/plugin.js:669
+- (fora de rota) → https://www.tiny.cloud/docs/tinymce/${tinymce.majorVersion}/${e.slug}/ — client/public/tinymce/plugins/help/plugin.min.js:1
+- (fora de rota) → https://developer.mozilla.org/en-US/docs/Web/API/Node/compareDocumentPosition — client/public/tinymce/plugins/searchreplace/plugin.js:532
+- (fora de rota) → https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorith — client/public/tinymce/themes/silver/theme.js:3225
+- (fora de rota) → https://stackoverflow.com/a/32673910/7377237 — client/public/tinymce/themes/silver/theme.js:3226
+- (fora de rota) → https://www.tiny.cloud/powered-by-tiny?utm_campaign=poweredby&utm_source=tiny&utm_medium=r — client/public/tinymce/themes/silver/theme.min.js:1
+- (fora de rota) → https://virtserver.swaggerhub.com/MAIKONMG1_12/CNJ/1.0.0 — client/src/pages/playground.tsx:352
+- (fora de rota) → https://comunicaapi.pje.jus.br/api/v1/comunicacao — robo-juridico/config.py:27
+- (fora de rota) → https://gateway.stg.cloud.pje.jus.br/domicilio-eletronico/api/v1/representados — robo-juridico/jwt-tools/call_pjud.js:7
+- (fora de rota) → https://comunicaapi.pje.jus.br/api/v1/comunicacao — robo-juridico/jwt-tools/call_pjud.js:8
+- SDK → OpenAI — server/routes (2).ts:1
+- GET /api/tjmg/fatores → https://www.debit.com.br/tabelas/tribunal-justica-mg — server/routes.ts:309
+- POST /api/pdpj/test-connection → https://gateway.cloud.pje.jus.br — server/routes.ts:362
+- POST /api/pdpj/test-connection → https://gateway.stg.cloud.pje.jus.br — server/routes.ts:363
+- POST /api/pdpj/test-connection → https://virtserver.swaggerhub.com/MAIKONMG1_1/CNJ/1.0.0 — server/routes.ts:366
+- POST /api/pdpj/test-connection → https://virtserver.swaggerhub.com/MAIKONMG1_12/CNJ/1.0.0 — server/routes.ts:367
+- POST /api/pdpj/comunicacoes → https://gateway.cloud.pje.jus.br — server/routes.ts:437
+- POST /api/pdpj/comunicacoes → https://gateway.stg.cloud.pje.jus.br — server/routes.ts:438
+- POST /api/pdpj/representados → https://gateway.cloud.pje.jus.br — server/routes.ts:480
+- POST /api/pdpj/representados → https://gateway.stg.cloud.pje.jus.br — server/routes.ts:481
+- POST /api/pdpj/habilitacao → https://gateway.cloud.pje.jus.br — server/routes.ts:514
+- POST /api/pdpj/habilitacao → https://gateway.stg.cloud.pje.jus.br — server/routes.ts:515
+- POST /api/pdpj/pessoa → https://gateway.cloud.pje.jus.br — server/routes.ts:543
+- POST /api/pdpj/pessoa → https://gateway.stg.cloud.pje.jus.br — server/routes.ts:544
+- POST /api/jurisprudencia/buscar → https://api-publica.datajud.cnj.jus.br/${alias}/_search — server/routes.ts:800
+- POST /api/datajud/consulta → https://api-publica.datajud.cnj.jus.br/${alias}/_search — server/routes.ts:2394
+- POST /api/datajud/consulta-oab → https://api-publica.datajud.cnj.jus.br/${alias}/_search — server/routes.ts:2472
+- POST /api/datajud/consulta-cpf → https://api-publica.datajud.cnj.jus.br/${alias}/_search — server/routes.ts:2551
+- POST /api/datajud/consulta-cpf → https://gateway.cloud.pje.jus.br/corporativo-proxy/api/v1 — server/routes.ts:2628
+- GET /api/corporativo/magistrados/:tribunal → https://domicilio-eletronico.pdpj.jus.br — server/routes.ts:2706
+- GET /api/corporativo/magistrados/:tribunal → https://gateway.stg.cloud.pje.jus.br/domicilio-eletronico-hml — server/routes.ts:2707
+- GET /api/corporativo/magistrados/:tribunal → https://comunicaapi.pje.jus.br/api/v1 — server/routes.ts:2708
+- GET /api/corporativo/magistrados/:tribunal → https://hcomunicaapi.cnj.jus.br/api/v1 — server/routes.ts:2709
+- PUT /api/settings/:key → https://planilha.tramitacaointeligente.com.br/api/v1 — server/routes.ts:3000
+- SDK → Gemini (SDK novo) — server/routes.ts:1
+- SDK → OpenAI — server/routes.ts:1
+- SDK → OpenAI — server/replit_integrations/audio/client.ts:1
+- SDK → OpenAI — server/replit_integrations/chat/routes.ts:1
+- SDK → OpenAI — server/replit_integrations/image/client.ts:1
+
+## 🤖 Modelos de IA no código
+- `gpt-5.1` — server/routes (2).ts:85
+- `gemini-2.5-flash` — server/routes.ts:892
+- `gpt-4o-mini-transcribe` — server/routes.ts:1581
+- `gemini-2.5-flash` — server/routes.ts:1618
+- `gemini-2.5-pro` — server/routes.ts:1618
+- `gemini-2.5-flash` — server/routes.ts:1716
+- `gemini-2.5-pro` — server/routes.ts:1716
+- `gemini-2.0-flash` ⚠️ ANTIGO — server/routes.ts:3247
+- `gemini-2.5-flash` — server/routes.ts:3339
+- `gpt-audio` — server/replit_integrations/audio/client.ts:110
+- `gpt-audio` — server/replit_integrations/audio/client.ts:121
+- `gpt-audio` — server/replit_integrations/audio/client.ts:157
+- `gpt-audio` — server/replit_integrations/audio/client.ts:185
+- `gpt-audio` — server/replit_integrations/audio/client.ts:193
+- `gpt-audio` — server/replit_integrations/audio/client.ts:207
+- `gpt-audio` — server/replit_integrations/audio/client.ts:215
+- `gpt-4o-mini-transcribe` — server/replit_integrations/audio/client.ts:238
+- `gpt-4o-mini-transcribe` — server/replit_integrations/audio/client.ts:247
+- `gpt-4o-mini-transcribe` — server/replit_integrations/audio/client.ts:254
+- `gpt-4o-mini-transcribe` — server/replit_integrations/audio/client.ts:263
+- `gpt-audio` — server/replit_integrations/audio/routes.ts:118
+- `gpt-audio` — server/replit_integrations/audio/routes.ts:120
+- `gpt-5.1` — server/replit_integrations/batch/utils.ts:20
+- `gpt-5.1` — server/replit_integrations/batch/utils.ts:72
+- `gpt-5.1` — server/replit_integrations/chat/routes.ts:107
+- `gpt-image-1` — server/replit_integrations/image/client.ts:15
+- `gpt-image-1` — server/replit_integrations/image/client.ts:22
+- `gpt-image-1` — server/replit_integrations/image/client.ts:32
+- `gpt-image-1` — server/replit_integrations/image/client.ts:48
+- `gpt-image-1` — server/replit_integrations/image/routes.ts:34
+
+## ❌ Imports para arquivo que não existe
+- `./prism-core` — client/public/tinymce/plugins/codesample/plugin.js:1060
+- `./audio` — client/replit_integrations/audio/index.ts:10
+- `../../db` — server/storage (2).ts:1
+- `./replit_integrations/batch` — server/replit_integrations/batch/utils.ts:13
+
+## 📋 O plano/manual da Replit confere?
+- ✅ rota `/` (README.md)
+- ✅ rota `/playground` (README.md)
+- ✅ rota `/comparador` (README.md)
+- ✅ rota `/consulta` (README.md)
+- ✅ rota `/auditoria` (README.md)
+- ✅ rota `/painel` (README.md)
+- ✅ rota `/tramitacao` (README.md)
+- ✅ rota `/filtrador` (README.md)
+- ✅ rota `/previdenciario` (README.md)
+- ✅ rota `/token` (README.md)
+- ✅ rota `/auditoria` (replit.md)
+- ✅ rota `/playground` (replit.md)
+- ✅ rota `/` (replit.md)
+- ✅ rota `/token` (replit.md)
+- ✅ rota `/consulta` (replit.md)
+- ✅ rota `/painel` (replit.md)
+- ✅ rota `/api/tjmg/fatores` (replit.md)
+- ✅ rota `/corporativo` (replit.md)
+- ✅ rota `/pdpj` (replit.md)
+- ✅ arquivo `api_djen.py` (robo-juridico/README.md)
+- ❌ não existe no código rota `/comunicacao` (robo-juridico/README.md)
+- ✅ arquivo `regex_parser.py` (robo-juridico/README.md)
+- ✅ arquivo `excel_manager.py` (robo-juridico/README.md)
+- ✅ arquivo `email_draft.py` (robo-juridico/README.md)
+- ✅ arquivo `drive_manager.py` (robo-juridico/README.md)
+- ✅ arquivo `genpub.js` (robo-juridico/jwt-tools/README.md)
+- ✅ arquivo `sign.js` (robo-juridico/jwt-tools/README.md)
+- ✅ arquivo `gen_pjud.js` (robo-juridico/jwt-tools/README.md)
+- ✅ arquivo `verify.js` (robo-juridico/jwt-tools/README.md)
+- ✅ arquivo `call_pjud.js` (robo-juridico/jwt-tools/README.md)
